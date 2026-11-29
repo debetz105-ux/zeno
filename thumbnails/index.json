@@ -2,14 +2,8 @@
   "version": 1,
   "rendererVersion": 1,
   "entries": {
-    "@materials/mat-658324f5-3a83-45c4-84d2-5c137bc324e1": {
-      "inputHash": "90fe6b53a72aeb6c",
-      "file": "thumbnails/@materials/mat-658324f5-3a83-45c4-84d2-5c137bc324e1.webp",
-      "width": 256,
-      "height": 256
-    },
     "models/Rounding corners shop.glb": {
-      "inputHash": "ce5e1b0a1e92d506",
+      "inputHash": "dc22a8764144290d",
       "file": "thumbnails/models/Rounding corners shop.glb.webp",
       "width": 256,
       "height": 256
