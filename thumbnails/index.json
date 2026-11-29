@@ -1,12 +1,5 @@
 {
   "version": 1,
   "rendererVersion": 1,
-  "entries": {
-    "models/Rounding corners shop.glb": {
-      "inputHash": "dc22a8764144290d",
-      "file": "thumbnails/models/Rounding corners shop.glb.webp",
-      "width": 256,
-      "height": 256
-    }
-  }
+  "entries": {}
 }

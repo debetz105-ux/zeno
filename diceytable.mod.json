@@ -7,10 +7,7 @@
   "entry": {
     "setup": "setup.json"
   },
-  "assets": [
-    "models/Rounding corners shop.glb",
-    "models/Rounding corners shop.meta.json"
-  ],
+  "assets": [],
   "compatibility": {
     "engine": ">=0.1 <1.0"
   },
